@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app {
+  text-align: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #ff4d6d;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+.yesBtn:hover {
+  transform: scale(1.1);
+}
+
+.noBtn {
+  background: #999;
+  color: white;
+}
+
+.success h1 {
+  font-size: 2rem;
+  color: white;
+}
+
+.success p {
+  color: white;
+  font-size: 1.2rem;
+}
